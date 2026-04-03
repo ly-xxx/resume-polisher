@@ -1,0 +1,17 @@
+*.aux
+*.log
+*.out
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.pyc
+__pycache__/
+.venv/
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+Thumbs.db
+.DS_Store

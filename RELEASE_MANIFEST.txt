@@ -1,0 +1,7 @@
+﻿# Release Manifest
+
+Generated: 2026-04-03_004323
+Source type: sanitized export from local working repository
+Recommended active prompt: prompts/roles_v16.md
+Legacy material: archive/legacy/
+Publish guidance: docs/publish.md
